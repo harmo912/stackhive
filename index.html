@@ -1,19 +1,256 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ever After Events</title>
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ever After Events — Votre mariage, notre histoire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:ital,wght@1,400;1,500;1,600&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <section id="hero"></section>
-  <section id="about"></section>
-  <section id="services"></section>
-  <section id="gallery"></section>
-  <section id="reviews"></section>
-  <section id="contact"></section>
 
-  <script src="js/script.js"></script>
+<!-- HEADER -->
+<header class="site-header" id="header">
+  <div class="header-inner">
+    <a href="#hero" class="logo">
+      <span class="logo-mark">E<span class="logo-amp">&amp;</span>A</span>
+      <span class="logo-text">Ever After Events</span>
+    </a>
+
+    <nav class="nav-desktop">
+      <a href="#hero">Accueil</a>
+      <a href="#about">À propos</a>
+      <a href="#services">Services</a>
+      <a href="#gallery">Galerie</a>
+      <a href="#reviews">Avis</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="nav-mobile">
+      <a href="#hero">Accueil</a>
+      <a href="#about">À propos</a>
+      <a href="#services">Nos services</a>
+      <a href="#gallery">Galerie</a>
+      <a href="#reviews">Avis clients</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="hero">
+  <div class="hero-slides">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=1600')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1550005809-91ad75fb315f?q=80&w=1600')"></div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1600')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="eyebrow">Agence de wedding planning</p>
+    <h1>Votre <em>&laquo; <span class="script-word">oui</span> &raquo;</em><br>mérite une histoire<br>à sa hauteur</h1>
+    <p class="hero-sub">Ever After Events imagine et orchestre des mariages sur-mesure, du premier rendez-vous jusqu'à la dernière danse.</p>
+    <a href="#contact" class="btn btn-primary">Réserver une consultation</a>
+  </div>
+  <a href="#reassurance" class="scroll-cue" aria-label="Défiler vers le bas">&#8595;</a>
+</section>
+
+<!-- REASSURANCE BANNER -->
+<section id="reassurance" class="reassurance">
+  <div class="reassurance-item"><span>+250</span>Mariages orchestrés</div>
+  <div class="reassurance-item"><span>9 ans</span>D'expérience</div>
+  <div class="reassurance-item"><span>98%</span>Clients satisfaits</div>
+  <div class="reassurance-item"><span>24h</span>Délai de réponse</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="about-media">
+    <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=1200" alt="Couple de mariés main dans la main dans un jardin fleuri">
+    <div class="about-media-frame"></div>
+  </div>
+  <div class="about-text">
+    <p class="eyebrow">À propos de nous</p>
+    <h2>Une équipe passionnée, un seul objectif : votre journée parfaite</h2>
+    <p>Depuis 2017, Ever After Events accompagne les couples qui veulent un mariage à leur image — élégant, sincère, sans stress. Nous prenons en charge chaque détail, du choix du lieu à la dernière bougie soufflée, pour que vous puissiez simplement vivre l'instant.</p>
+    <p>Notre équipe de wedding planners connaît les plus beaux lieux, les meilleurs artisans, et surtout, l'art de transformer une idée en souvenir inoubliable.</p>
+    <ul class="about-list">
+      <li>Accompagnement personnalisé de A à Z</li>
+      <li>Réseau exclusif de prestataires triés sur le volet</li>
+      <li>Présence le jour J pour une tranquillité totale</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how">
+  <p class="eyebrow center">Comment ça marche</p>
+  <h2 class="center">De la première idée au grand jour</h2>
+  <div class="how-steps">
+    <div class="how-step">
+      <span class="how-num">01</span>
+      <h3>Prise de contact</h3>
+      <p>Nous échangeons sur votre vision, votre budget et vos envies, sans engagement.</p>
+    </div>
+    <div class="how-step">
+      <span class="how-num">02</span>
+      <h3>Consultation</h3>
+      <p>Nous construisons ensemble le concept : lieu, ambiance, prestataires, budget détaillé.</p>
+    </div>
+    <div class="how-step">
+      <span class="how-num">03</span>
+      <h3>Planification</h3>
+      <p>Nous coordonnons chaque prestataire et affinons chaque détail, semaine après semaine.</p>
+    </div>
+    <div class="how-step">
+      <span class="how-num">04</span>
+      <h3>Jour J</h3>
+      <p>Nous sommes sur place pour tout orchestrer, afin que vous ne pensiez qu'à célébrer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="services">
+  <p class="eyebrow center">Nos services</p>
+  <h2 class="center">Ce que nous faisons pour vous</h2>
+  <div class="services-grid">
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800" alt="Table de réception fleurie">
+      <h3>Organisation complète</h3>
+      <p>De la recherche du lieu à la gestion du jour J, nous prenons tout en charge pour un mariage sans fausse note.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800" alt="Décoration florale de cérémonie">
+      <h3>Coordination jour J</h3>
+      <p>Vous avez déjà tout organisé ? Nous prenons le relais pour que vous profitiez pleinement, sans stress logistique.</p>
+    </div>
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=800" alt="Bouquet de mariée">
+      <h3>Packs sur-mesure</h3>
+      <p>Décoration, traiteur, photographe, musique : composez le mariage qui vous ressemble, à votre rythme.</p>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-inner">
+    <div class="stat"><span>250+</span>Mariages réalisés</div>
+    <div class="stat"><span>60+</span>Prestataires partenaires</div>
+    <div class="stat"><span>9</span>Années d'expérience</div>
+    <div class="stat"><span>4.9/5</span>Note moyenne clients</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <p class="eyebrow center">Galerie</p>
+  <h2 class="center">Des instants qui racontent une histoire</h2>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=900" alt="Cérémonie de mariage en extérieur"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=900" alt="Couple souriant"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=900" alt="Table décorée de fleurs"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=900" alt="Allée fleurie de cérémonie"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=900" alt="Bouquet de la mariée"></div>
+    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1550005809-91ad75fb315f?q=80&w=900" alt="Réception de mariage en soirée"></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="reviews" class="reviews">
+  <p class="eyebrow center light">Avis clients</p>
+  <h2 class="center light">Ils nous ont fait confiance</h2>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>&laquo; Une équipe à l'écoute, un jour J parfait du début à la fin. Nous n'avons eu qu'à profiter. &raquo;</p>
+      <p class="review-author">— Camille &amp; Thomas</p>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>&laquo; Ever After Events a transformé nos idées en un mariage encore plus beau que ce qu'on imaginait. &raquo;</p>
+      <p class="review-author">— Aïcha &amp; Karim</p>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>&laquo; Réactifs, organisés, chaleureux. On les recommande les yeux fermés à tous les futurs mariés. &raquo;</p>
+      <p class="review-author">— Léa &amp; Antoine</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="contact-text">
+    <p class="eyebrow">Contact</p>
+    <h2>Parlons de votre mariage</h2>
+    <p>Racontez-nous votre projet : nous revenons vers vous sous 24h pour organiser un premier échange gratuit et sans engagement.</p>
+    <ul class="contact-info">
+      <li>📞 +229 01 00 00 00 00</li>
+      <li>✉️ contact@everafterevents.fr</li>
+      <li>📍 Cotonou, Bénin</li>
+    </ul>
+  </div>
+  <form class="contact-form">
+    <label>Nom complet
+      <input type="text" name="name" placeholder="Votre nom" required>
+    </label>
+    <label>Email
+      <input type="email" name="email" placeholder="vous@email.com" required>
+    </label>
+    <label>Votre message
+      <textarea name="message" rows="4" placeholder="Parlez-nous de votre projet de mariage..." required></textarea>
+    </label>
+    <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-col footer-brand">
+      <span class="logo-mark">E<span class="logo-amp">&amp;</span>A</span>
+      <p>Ever After Events imagine et orchestre des mariages sur-mesure, avec élégance et sincérité.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navigation</h4>
+      <a href="#hero">Accueil</a>
+      <a href="#about">À propos</a>
+      <a href="#services">Nos services</a>
+      <a href="#gallery">Galerie</a>
+      <a href="#reviews">Avis clients</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <a href="tel:+22901000000">+229 01 00 00 00 00</a>
+      <a href="mailto:contact@everafterevents.fr">contact@everafterevents.fr</a>
+      <span>Cotonou, Bénin</span>
+    </div>
+    <div class="footer-col">
+      <h4>Suivez-nous</h4>
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="Pinterest">PT</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Ever After Events. Tous droits réservés.</span>
+  </div>
+</footer>
+
+<a href="#contact" class="floating-cta">Prendre RDV</a>
+
+<script src="js/script.js"></script>
 </body>
 </html>
