@@ -1,0 +1,18 @@
+:root {
+  --color-primary: #b76e79;
+  --color-secondary: #f4e9e1;
+  --color-text: #2e2e2e;
+  --font-title: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+}
