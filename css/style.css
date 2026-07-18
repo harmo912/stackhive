@@ -275,7 +275,7 @@ h1, h2, h3 {
 @keyframes popIn { from { opacity: 0; transform: scale(0) rotate(-45deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
  
 .hero-content .eyebrow { color: var(--color-gold-soft); }
-.hero-title { font-size: clamp(2.4rem, 5vw, 4.1rem); margin-bottom: 1.3rem; display: block; }
+.hero-title { font-size: clamp(2.4rem, 3.5vw, 4.1rem); margin-bottom: 1.3rem; display: block; }
 .hero-title > span { display: block; }
 .hero-title em { color: var(--color-rose); font-style: italic; }
 .hero-lead {
