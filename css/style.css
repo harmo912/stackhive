@@ -276,7 +276,7 @@ h1, h2, h3 {
  
 .hero-content .eyebrow { color: var(--color-gold-soft); }
 .hero-title { font-size: clamp(2.4rem, 5vw, 4.1rem); margin-bottom: 1.3rem; display: block; }
-.hero-title span { display: block; }
+.hero-title > span { display: block; }
 .hero-title em { color: var(--color-rose); font-style: italic; }
 .hero-lead {
   font-size: clamp(1.5rem, 3.2vw, 2.5rem);
