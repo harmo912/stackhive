@@ -155,7 +155,7 @@ h1, h2, h3 {
   font-size: 1rem;
   letter-spacing: -0.02em;
   color: var(--color-text-light);
-  border: 1.5px solid var(--color-gold);
+  border: 1.5px solid var(--color-rose);
   border-radius: 50%;
   width: 38px; height: 38px;
   line-height: 35px;
@@ -273,22 +273,22 @@ h1, h2, h3 {
 .hero-ornament .orn-diamond { fill: var(--color-gold); opacity: 0; transform-origin: 80px 12px; animation: popIn 0.6s var(--ease) 1s forwards; }
 @keyframes drawLine { to { stroke-dashoffset: 0; } }
 @keyframes popIn { from { opacity: 0; transform: scale(0) rotate(-45deg); } to { opacity: 1; transform: scale(1) rotate(0); } }
- 
-.hero-content .eyebrow { color: var(--color-gold-soft); }
-.hero-title { font-size: clamp(2.4rem, 3.5vw, 4.1rem); margin-bottom: 1.3rem; display: block; }
+
+.hero-content .eyebrow { color: var(--color-rose); }
+.hero-title { font-size: clamp(2.4rem, 4vw, 4rem); margin-bottom: 1.2rem; display: block; }
 .hero-title > span { display: block; }
 .hero-title em { color: var(--color-rose); font-style: italic; }
 .hero-lead {
-  font-size: clamp(1.5rem, 3.2vw, 2.5rem);
+  font-size: clamp(1.5rem, 4vw, 3.5rem);
   font-weight: 500;
   white-space: nowrap;
-  margin-bottom: 0.4rem;
+  margin-bottom: 0.9rem;
 }
 .script-word {
-  font-family: var(--font-script);
+  font-family: 'Yellowtail', cursive;
   font-style: normal;
   font-size: 1.3em;
-  color: var(--color-gold-soft);
+  color: var(--color-rose);
 }
 .hero-lead .script-word { font-size: 1.2em; }
 .hero-sub {
