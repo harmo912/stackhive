@@ -123,5 +123,44 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
  
-});
+  /* ---------- CONTACT FORM (FormSubmit AJAX) ---------- */
+  const contactForm = document.getElementById('contactForm');
+  const formFeedback = document.getElementById('formFeedback');
  
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalLabel = submitBtn.textContent;
+ 
+      submitBtn.textContent = 'Envoi en cours...';
+      submitBtn.disabled = true;
+      formFeedback.textContent = '';
+      formFeedback.className = 'form-feedback';
+ 
+      const formData = new FormData(contactForm);
+      const email = contactForm.action.split('/').pop();
+ 
+      try {
+        const response = await fetch(`https://formsubmit.co/ajax/${email}`, {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: formData
+        });
+ 
+        if (!response.ok) throw new Error('Request failed');
+ 
+        formFeedback.textContent = 'Merci ! Votre message a bien été envoyé, nous revenons vers vous sous 24h.';
+        formFeedback.classList.add('success');
+        contactForm.reset();
+      } catch (err) {
+        formFeedback.textContent = "Une erreur est survenue lors de l'envoi. Merci de réessayer ou de nous contacter directement par téléphone.";
+        formFeedback.classList.add('error');
+      } finally {
+        submitBtn.textContent = originalLabel;
+        submitBtn.disabled = false;
+      }
+    });
+  }
+ 
+});

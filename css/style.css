@@ -647,6 +647,23 @@ h1, h2, h3 {
 }
 .contact-form input:focus, .contact-form textarea:focus { outline: none; border-color: var(--color-gold); box-shadow: 0 0 0 3px rgba(184,144,90,0.18); }
 .contact-form .btn { align-self: flex-start; border: none; cursor: pointer; }
+.contact-form .btn:disabled { opacity: 0.7; cursor: wait; transform: none; }
+.form-feedback {
+  font-size: 0.98rem;
+  line-height: 1.5;
+  font-style: normal;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.4s ease, max-height 0.4s ease;
+}
+.form-feedback.success, .form-feedback.error {
+  opacity: 1;
+  max-height: 100px;
+  padding-top: 0.4rem;
+}
+.form-feedback.success { color: var(--color-wine); }
+.form-feedback.error { color: #a13b3b; }
  
 /* ===== FOOTER ===== */
 .site-footer { background: var(--color-navy); color: var(--color-text-light); padding: 5rem 8% 2rem; }
