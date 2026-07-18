@@ -5,11 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ever After Events — Votre mariage, notre histoire</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Playfair+Display:ital,wght@1,400;1,500;1,600&family=Yellowtail&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
+ 
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <span class="loader-mark">E<span class="loader-amp">&amp;</span>A</span>
+</div>
+ 
 <!-- HEADER -->
 <header class="site-header" id="header">
   <div class="header-inner">
@@ -17,33 +23,35 @@
       <span class="logo-mark">E<span class="logo-amp">&amp;</span>A</span>
       <span class="logo-text">Ever After Events</span>
     </a>
-
+ 
     <nav class="nav-desktop">
       <a href="#hero">Accueil</a>
       <a href="#about">À propos</a>
       <a href="#services">Services</a>
       <a href="#gallery">Galerie</a>
+      <a href="#faq">Questions</a>
       <a href="#reviews">Avis</a>
       <a href="#contact">Contact</a>
     </nav>
-
+ 
     <button class="burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
-
+ 
   <div class="mobile-menu" id="mobileMenu">
     <nav class="nav-mobile">
       <a href="#hero">Accueil</a>
       <a href="#about">À propos</a>
       <a href="#services">Nos services</a>
       <a href="#gallery">Galerie</a>
+      <a href="#faq">Questions fréquentes</a>
       <a href="#reviews">Avis clients</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
-
+ 
 <!-- HERO -->
 <section id="hero" class="hero">
   <div class="hero-slides">
@@ -53,34 +61,48 @@
     <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1600')"></div>
   </div>
   <div class="hero-overlay"></div>
+ 
   <div class="hero-content">
-    <p class="eyebrow">Agence de wedding planning</p>
-    <h1>Votre <em>&laquo; <span class="script-word">oui</span> &raquo;</em><br>mérite une histoire<br>à sa hauteur</h1>
-    <p class="hero-sub">Ever After Events imagine et orchestre des mariages sur-mesure, du premier rendez-vous jusqu'à la dernière danse.</p>
-    <a href="#contact" class="btn btn-primary">Réserver une consultation</a>
+    <svg class="hero-ornament" viewBox="0 0 160 24" aria-hidden="true">
+      <line x1="0" y1="12" x2="65" y2="12" class="orn-line"></line>
+      <path d="M80 4 L86 12 L80 20 L74 12 Z" class="orn-diamond"></path>
+      <line x1="95" y1="12" x2="160" y2="12" class="orn-line orn-line-r"></line>
+    </svg>
+    <p class="eyebrow reveal-item">Wedding planning d'exception</p>
+    <h1 class="hero-title">
+      <span class="reveal-item">Votre «&nbsp;<em><span class="script-word">oui</span></em>&nbsp;»</span>
+      <span class="reveal-item">mérite une histoire</span>
+      <span class="reveal-item">à sa hauteur</span>
+    </h1>
+    <p class="hero-sub reveal-item">Ever After Events imagine et orchestre des mariages sur-mesure, où chaque détail est pensé avec la même exigence — du premier rendez-vous jusqu'à la dernière danse.</p>
+    <a href="#contact" class="btn btn-primary reveal-item">Réserver une consultation</a>
+  </div>
+ 
+  <div class="hero-slide-dots" aria-hidden="true">
+    <span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span>
   </div>
   <a href="#reassurance" class="scroll-cue" aria-label="Défiler vers le bas">&#8595;</a>
 </section>
-
+ 
 <!-- REASSURANCE BANNER -->
 <section id="reassurance" class="reassurance">
-  <div class="reassurance-item"><span>+250</span>Mariages orchestrés</div>
-  <div class="reassurance-item"><span>9 ans</span>D'expérience</div>
-  <div class="reassurance-item"><span>98%</span>Clients satisfaits</div>
-  <div class="reassurance-item"><span>24h</span>Délai de réponse</div>
+  <div class="reassurance-item reveal"><span class="counter" data-target="250" data-suffix="+">0</span>Mariages orchestrés</div>
+  <div class="reassurance-item reveal"><span class="counter" data-target="9" data-suffix=" ans">0</span>D'expérience</div>
+  <div class="reassurance-item reveal"><span class="counter" data-target="98" data-suffix="%">0</span>Clients satisfaits</div>
+  <div class="reassurance-item reveal"><span class="counter" data-target="24" data-suffix="h">0</span>Délai de réponse</div>
 </section>
-
+ 
 <!-- ABOUT -->
 <section id="about" class="about">
-  <div class="about-media">
-    <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=1200" alt="Couple de mariés main dans la main dans un jardin fleuri">
+  <div class="about-media reveal">
+    <img src="https://images.unsplash.com/photo-1507650029083-5092f9b2b2e6?q=80&w=1200" alt="Mains d'un couple de mariés lors de l'échange des alliances">
     <div class="about-media-frame"></div>
   </div>
-  <div class="about-text">
+  <div class="about-text reveal">
     <p class="eyebrow">À propos de nous</p>
     <h2>Une équipe passionnée, un seul objectif : votre journée parfaite</h2>
-    <p>Depuis 2017, Ever After Events accompagne les couples qui veulent un mariage à leur image — élégant, sincère, sans stress. Nous prenons en charge chaque détail, du choix du lieu à la dernière bougie soufflée, pour que vous puissiez simplement vivre l'instant.</p>
-    <p>Notre équipe de wedding planners connaît les plus beaux lieux, les meilleurs artisans, et surtout, l'art de transformer une idée en souvenir inoubliable.</p>
+    <p>Depuis 2017, Ever After Events accompagne les couples qui rêvent d'un mariage à leur image — élégant, sincère, sans le moindre stress. Nous prenons en charge chaque détail, du choix du lieu à la dernière bougie soufflée, pour que vous puissiez simplement vivre l'instant.</p>
+    <p>Notre équipe de wedding planners connaît les plus beaux lieux, les artisans les plus talentueux, et surtout, l'art de transformer une idée en souvenir inoubliable.</p>
     <ul class="about-list">
       <li>Accompagnement personnalisé de A à Z</li>
       <li>Réseau exclusif de prestataires triés sur le volet</li>
@@ -88,87 +110,202 @@
     </ul>
   </div>
 </section>
-
+ 
 <!-- HOW IT WORKS -->
 <section class="how">
-  <p class="eyebrow center">Comment ça marche</p>
-  <h2 class="center">De la première idée au grand jour</h2>
+  <p class="eyebrow center reveal">Comment ça marche</p>
+  <h2 class="center reveal">De la première idée au grand jour</h2>
   <div class="how-steps">
-    <div class="how-step">
+    <div class="how-step reveal">
       <span class="how-num">01</span>
       <h3>Prise de contact</h3>
       <p>Nous échangeons sur votre vision, votre budget et vos envies, sans engagement.</p>
     </div>
-    <div class="how-step">
+    <div class="how-step reveal">
       <span class="how-num">02</span>
       <h3>Consultation</h3>
       <p>Nous construisons ensemble le concept : lieu, ambiance, prestataires, budget détaillé.</p>
     </div>
-    <div class="how-step">
+    <div class="how-step reveal">
       <span class="how-num">03</span>
       <h3>Planification</h3>
       <p>Nous coordonnons chaque prestataire et affinons chaque détail, semaine après semaine.</p>
     </div>
-    <div class="how-step">
+    <div class="how-step reveal">
       <span class="how-num">04</span>
       <h3>Jour J</h3>
       <p>Nous sommes sur place pour tout orchestrer, afin que vous ne pensiez qu'à célébrer.</p>
     </div>
   </div>
 </section>
-
+ 
+<!-- PHILOSOPHY / MANIFESTO (NEW SECTION) -->
+<section class="philosophy">
+  <div class="philosophy-inner">
+    <p class="eyebrow light center reveal">Notre philosophie</p>
+    <svg class="divider-ornament reveal" viewBox="0 0 200 20" aria-hidden="true">
+      <line x1="0" y1="10" x2="85" y2="10"></line>
+      <path d="M100 2 L108 10 L100 18 L92 10 Z"></path>
+      <line x1="115" y1="10" x2="200" y2="10"></line>
+    </svg>
+    <blockquote class="philosophy-quote reveal">
+      Un mariage réussi n'est pas une addition de prestations parfaites.<br>
+      C'est une émotion, orchestrée avec justesse, du premier regard<br class="only-desktop">
+      à la dernière étincelle.
+    </blockquote>
+    <p class="philosophy-author reveal">— L'équipe Ever After Events</p>
+ 
+    <div class="philosophy-pillars">
+      <div class="pillar reveal">
+        <h3>Écoute</h3>
+        <p>Votre histoire guide chacune de nos décisions, sans jamais imposer la nôtre.</p>
+      </div>
+      <div class="pillar reveal">
+        <h3>Élégance</h3>
+        <p>Chaque détail est pensé avec sobriété, raffinement et une vraie cohérence d'ensemble.</p>
+      </div>
+      <div class="pillar reveal">
+        <h3>Exigence</h3>
+        <p>Rien n'est laissé au hasard, jusqu'à la dernière minute avant votre entrée.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
 <!-- SERVICES -->
 <section id="services" class="services">
-  <p class="eyebrow center">Nos services</p>
-  <h2 class="center">Ce que nous faisons pour vous</h2>
+  <p class="eyebrow center reveal">Nos services</p>
+  <h2 class="center reveal">Ce que nous faisons pour vous</h2>
   <div class="services-grid">
-    <div class="service-card">
-      <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800" alt="Table de réception fleurie">
+    <div class="service-card reveal">
+      <div class="service-card-media">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800" alt="Table de réception fleurie">
+      </div>
       <h3>Organisation complète</h3>
       <p>De la recherche du lieu à la gestion du jour J, nous prenons tout en charge pour un mariage sans fausse note.</p>
     </div>
-    <div class="service-card">
-      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=800" alt="Décoration florale de cérémonie">
+    <div class="service-card reveal">
+      <div class="service-card-media">
+        <img src="https://images.unsplash.com/photo-1608009232260-9b527a5bb9bd?q=80&w=800" alt="Couple de mariés lors de la cérémonie">
+      </div>
       <h3>Coordination jour J</h3>
       <p>Vous avez déjà tout organisé ? Nous prenons le relais pour que vous profitiez pleinement, sans stress logistique.</p>
     </div>
-    <div class="service-card">
-      <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=800" alt="Bouquet de mariée">
+    <div class="service-card reveal">
+      <div class="service-card-media">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=800" alt="Bouquet de mariée">
+      </div>
       <h3>Packs sur-mesure</h3>
       <p>Décoration, traiteur, photographe, musique : composez le mariage qui vous ressemble, à votre rythme.</p>
     </div>
+         <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1550005809-91ad75fb315f?q=80&w=800" alt="Cocktail">
+      <h3>Personnalisations à la demande du client</h3>
+      <p>Parce que vous méritez que l'on se rappelle de vous de toutes les manières possibles.</p>
+    </div>
+     <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=800" alt="Dispositions">
+      <h3>Une disposition originale permettant l'inclusion de tous les invités.</h3>
+      <p>Parce que vous méritez que l'on se rappelle de vous de toutes les manières possibles.</p>
+    </div>
   </div>
 </section>
-
+ 
 <!-- STATS -->
 <section class="stats">
   <div class="stats-inner">
-    <div class="stat"><span>250+</span>Mariages réalisés</div>
-    <div class="stat"><span>60+</span>Prestataires partenaires</div>
-    <div class="stat"><span>9</span>Années d'expérience</div>
-    <div class="stat"><span>4.9/5</span>Note moyenne clients</div>
+    <div class="stat reveal"><span class="counter" data-target="250" data-suffix="+">0</span>Mariages réalisés</div>
+    <div class="stat reveal"><span class="counter" data-target="60" data-suffix="+">0</span>Prestataires partenaires</div>
+    <div class="stat reveal"><span class="counter" data-target="9" data-suffix="">0</span>Années d'expérience</div>
+    <div class="stat reveal"><span class="counter" data-target="4.9" data-suffix="/5" data-decimal="1">0</span>Note moyenne clients</div>
   </div>
 </section>
-
+ 
 <!-- GALLERY -->
 <section id="gallery" class="gallery">
-  <p class="eyebrow center">Galerie</p>
-  <h2 class="center">Des instants qui racontent une histoire</h2>
+  <p class="eyebrow center reveal">Galerie</p>
+  <h2 class="center reveal">Des instants qui racontent une histoire</h2>
   <div class="gallery-grid">
-    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=900" alt="Cérémonie de mariage en extérieur"></div>
-    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=900" alt="Couple souriant"></div>
-    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=900" alt="Table décorée de fleurs"></div>
-    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=900" alt="Allée fleurie de cérémonie"></div>
-    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=900" alt="Bouquet de la mariée"></div>
-    <div class="gallery-item"><img src="https://images.unsplash.com/photo-1550005809-91ad75fb315f?q=80&w=900" alt="Réception de mariage en soirée"></div>
+    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1695281535578-ce371088bb3e?q=80&w=900" alt="Cérémonie de mariage en extérieur"></div>
+    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1665258918932-9e358bcfba0f?q=80&w=900" alt="Couple souriant"></div>
+    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=900" alt="Table décorée de fleurs"></div>
+    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1608009232260-9b527a5bb9bd?q=80&w=900" alt="Couple de mariés en tenue de cérémonie"></div>
+    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=900" alt="Bouquet de la mariée"></div>
+    <div class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1483042673779-b26883c2100f?q=80&w=900" alt="Réception de mariage en soirée"></div>
   </div>
 </section>
-
+ 
+<!-- FAQ (NEW SECTION) -->
+<section id="faq" class="faq">
+  <p class="eyebrow center reveal">Questions fréquentes</p>
+  <h2 class="center reveal">Tout ce que vous devez savoir</h2>
+ 
+  <div class="faq-list">
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>Combien de temps à l'avance faut-il vous contacter ?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Idéalement 8 à 12 mois avant la date, pour sécuriser les plus beaux lieux et prestataires. Mais nous accompagnons aussi les projets plus courts, jusqu'à quelques semaines du grand jour.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>Travaillez-vous avec un budget déjà fixé ?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Tout à fait. Nous construisons chaque proposition autour de votre enveloppe, en priorisant ce qui compte vraiment pour vous, sans jamais dépasser le cadre défini ensemble.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>Intervenez-vous uniquement pour la coordination du jour J ?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Non, nous proposons aussi bien un accompagnement complet dès la première idée qu'une coordination du jour J seule, si vous avez déjà tout organisé de votre côté.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>Proposez-vous des prestataires imposés ?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Jamais. Nous vous recommandons les artisans de notre réseau qui correspondent à votre style et votre budget, mais le choix final vous revient toujours.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>Vos services sont-ils disponibles hors de Cotonou ?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Oui, nous nous déplaçons dans tout le Bénin et pouvons organiser des mariages à l'étranger selon vos envies. Parlons-en ensemble lors de notre premier échange.</p>
+      </div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        <span>Comment se déroule le premier rendez-vous ?</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Un échange d'environ 45 minutes, en visio ou en personne, sans engagement. Nous écoutons votre vision et vous présentons la formule la plus adaptée à votre projet.</p>
+      </div>
+    </div>
+  </div>
+</section>
+ 
 <!-- TESTIMONIALS -->
 <section id="reviews" class="reviews">
-  <p class="eyebrow center light">Avis clients</p>
-  <h2 class="center light">Ils nous ont fait confiance</h2>
-  <div class="reviews-grid">
+  <p class="eyebrow light center reveal">Avis clients</p>
+  <h2 class="center light reveal">Ils nous ont fait confiance</h2>
+</section>
+ 
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marqueeTrack">
     <div class="review-card">
       <div class="stars">★★★★★</div>
       <p>&laquo; Une équipe à l'écoute, un jour J parfait du début à la fin. Nous n'avons eu qu'à profiter. &raquo;</p>
@@ -184,22 +321,40 @@
       <p>&laquo; Réactifs, organisés, chaleureux. On les recommande les yeux fermés à tous les futurs mariés. &raquo;</p>
       <p class="review-author">— Léa &amp; Antoine</p>
     </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>&laquo; Un sens du détail impressionnant. Chaque prestataire était exactement dans le ton qu'on souhaitait. &raquo;</p>
+      <p class="review-author">— Nadia &amp; Yannick</p>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>&laquo; Ils ont géré un imprévu de dernière minute sans qu'on s'en aperçoive. Un vrai soulagement. &raquo;</p>
+      <p class="review-author">— Sarah &amp; Michael</p>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p>&laquo; Le meilleur investissement de notre mariage. On a enfin pu profiter de notre propre fête. &raquo;</p>
+      <p class="review-author">— Chloé &amp; Boris</p>
+    </div>
   </div>
-</section>
-
+</div>
+ 
 <!-- CONTACT -->
 <section id="contact" class="contact">
-  <div class="contact-text">
+  <div class="contact-text reveal">
     <p class="eyebrow">Contact</p>
     <h2>Parlons de votre mariage</h2>
     <p>Racontez-nous votre projet : nous revenons vers vous sous 24h pour organiser un premier échange gratuit et sans engagement.</p>
     <ul class="contact-info">
-      <li>📞 +229 01 00 00 00 00</li>
-      <li>✉️ contact@everafterevents.fr</li>
-      <li>📍 Cotonou, Bénin</li>
+      <li><i class="bi bi-telephone-fill"></i> +229 01 00 00 00 00</li>
+      <li><i class="bi bi-envelope-fill"></i> contact@everafterevents.fr</li>
+      <li><i class="bi bi-geo-alt-fill"></i> Cotonou, Bénin</li>
     </ul>
   </div>
-  <form class="contact-form">
+  <form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/divinhounleba@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Nouvelle demande — Ever After Events">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
     <label>Nom complet
       <input type="text" name="name" placeholder="Votre nom" required>
     </label>
@@ -210,9 +365,10 @@
       <textarea name="message" rows="4" placeholder="Parlez-nous de votre projet de mariage..." required></textarea>
     </label>
     <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+    <p class="form-feedback" id="formFeedback"></p>
   </form>
 </section>
-
+ 
 <!-- FOOTER -->
 <footer class="site-footer">
   <div class="footer-grid">
@@ -226,6 +382,7 @@
       <a href="#about">À propos</a>
       <a href="#services">Nos services</a>
       <a href="#gallery">Galerie</a>
+      <a href="#faq">Questions fréquentes</a>
       <a href="#reviews">Avis clients</a>
       <a href="#contact">Contact</a>
     </div>
@@ -233,14 +390,15 @@
       <h4>Contact</h4>
       <a href="tel:+22901000000">+229 01 00 00 00 00</a>
       <a href="mailto:contact@everafterevents.fr">contact@everafterevents.fr</a>
-      <span>Cotonou, Bénin</span>
+      <span class="footer-line">Cotonou, Bénin</span>
     </div>
     <div class="footer-col">
       <h4>Suivez-nous</h4>
       <div class="footer-socials">
-        <a href="#" aria-label="Instagram">IG</a>
-        <a href="#" aria-label="Facebook">FB</a>
-        <a href="#" aria-label="Pinterest">PT</a>
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+        <a href="mailto:divinhounleba@gmail.com" target="_blank" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        <a href="https://wa.me/22991736505?text=Bonjour%2C%20je%20souhaite%20parler%20de%20mon%20mariage." target="_blank" aria-label="Whatsapp"><i class="bi bi-whatsapp"></i></a>
       </div>
     </div>
   </div>
@@ -248,9 +406,9 @@
     <span>© 2026 Ever After Events. Tous droits réservés.</span>
   </div>
 </footer>
-
+ 
 <a href="#contact" class="floating-cta">Prendre RDV</a>
-
+ 
 <script src="js/script.js"></script>
 </body>
 </html>
